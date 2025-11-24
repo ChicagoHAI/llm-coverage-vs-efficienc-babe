@@ -1,0 +1,14 @@
+{
+  "dataset": "mbpp",
+  "num_tasks": 20,
+  "samples_per_task": 5,
+  "k_eval": 5,
+  "pass1_base": 0.35,
+  "pass5_base": 0.7,
+  "pass1_plus": 0.25,
+  "pass5_plus": 0.55,
+  "attempts_to_success_mean": 1.5714285714285714,
+  "time_to_success_mean": 4.979341115270342,
+  "unique_ratio_mean": 1.0,
+  "unique_ratio_std": 0.0
+}

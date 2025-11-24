@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "stages": {
+    "resource_finder": {
+      "success": true,
+      "completion_marker": "/data/hypogenicai/workspaces/llm-coverage-vs-efficienc-babe/.resource_finder_complete",
+      "outputs": {
+        "literature_review": "/data/hypogenicai/workspaces/llm-coverage-vs-efficienc-babe/literature_review.md",
+        "resources_catalog": "/data/hypogenicai/workspaces/llm-coverage-vs-efficienc-babe/resources.md",
+        "papers_dir": "/data/hypogenicai/workspaces/llm-coverage-vs-efficienc-babe/papers",
+        "datasets_dir": "/data/hypogenicai/workspaces/llm-coverage-vs-efficienc-babe/datasets",
+        "code_dir": "/data/hypogenicai/workspaces/llm-coverage-vs-efficienc-babe/code"
+      },
+      "log_file": "/data/hypogenicai/workspaces/llm-coverage-vs-efficienc-babe/logs/resource_finder_codex.log",
+      "elapsed_time": 225.38868403434753
+    },
+    "experiment_runner": {
+      "success": true,
+      "return_code": 0,
+      "elapsed_time": 5869.088602542877,
+      "log_file": "/data/hypogenicai/workspaces/llm-coverage-vs-efficienc-babe/logs/execution_codex.log"
+    }
+  },
+  "work_dir": "/data/hypogenicai/workspaces/llm-coverage-vs-efficienc-babe"
+}
